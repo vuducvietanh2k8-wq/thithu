@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8">
+    <title>Chụp ảnh phố | Xưởng Nâu</title>
+    <link rel="stylesheet" href="css/style.css">
+  </head>
+  <body>
+    <header>
+      <span>Xưởng Nâu</span> <a href="#dang-ky">Đăng ký</a>
+    </header>
+
+    <main>
+      <h1>Chụp ảnh phố</h1>
+      <img src="./images/cam.svg" width="300" alt="Ảnh chụp phố">
+
+      <p>Ánh sáng và góc máy. <strong>Chỉ còn 8 chỗ.</strong></p>
+      <ul>
+        <li>Chụp ngược sáng</li>
+        <li>Bố cục đường phố</li>
+      </ul>
+
+      <h2>Lịch học</h2>
+      <table>
+        <tr>
+          <th>Ca</th>
+          <th>Giờ</th>
+        </tr>
+        <tr>
+          <td>Sáng</td>
+          <td>08:00</td>
+        </tr>
+        <tr>
+          <td>Chiều</td>
+          <td>14:00</td>
+        </tr>
+      </table>
+
+      <h2 id="dang-ky">Đăng ký</h2>
+      <form action="/dang-ky" method="post">
+        <p>
+          <label for="ten">Họ tên</label>
+          <input type="text" id="ten" name="ten" required>
+        </p>
+        <p>
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" required>
+        </p>
+        <p>
+          <label for="ca">Ca học</label>
+          <select id="ca" name="ca">
+            <option value="sang">Sáng</option>
+            <option value="chieu">Chiều</option>
+          </select>
+        </p>
+        <button type="submit">Giữ chỗ</button>
+      </form>
+    </main>
+
+    <footer>
+      <p>Liên hệ Xưởng Nâu tại sảnh B.</p>
+    </footer>
+  </body>
+</html>
